@@ -1,0 +1,26 @@
+drug_id,brand_name,therapeutic_area,unit_wac_price,rebate_pct,launch_date
+DRG-01,  oncoprime 100mg ,oncology,1250.00,12.5,2022-05-10
+DRG-02,cardioshield xr,CARDIOLOGY ,420.50,8.0,15-03-2021
+DRG-03,  neurocalm  20mg,neurology,310.00,,2023-09-01
+DRG-04,respiraclear inhaler,pulmonology,680.00,5.0,2024-01-20
+DRG-05,IMMUNOBOOST IV,  immunology ,2400.00,15.0,2020-11-14
+DRG-06,glucobalance 500mg,Endocrinology,195.00,,2021/07/22
+DRG-07,rheumaease 50mg,rheumatology,890.00,10.0,2023-04-05
+DRG-08,  dermacare cream,dermatology,150.00,4.0,2022-08-12
+DRG-09,oncomax 250mg,ONCOLOGY,1850.00,14.0,2023-02-18
+DRG-10,vasoflow  40mg,cardiology,340.00,7.5,10-10-2020
+DRG-11,synapseplus 10mg,neurology ,515.00,,2024-03-01
+DRG-12,pulmoease neb,pulmonology,490.00,6.0,2022/11/30
+DRG-13,  cytoguard iv ,IMMUNOLOGY,3100.00,18.0,2021-05-25
+DRG-14,insulpro pen,endocrinology,720.00,9.0,2023-06-14
+DRG-15,arthroflex 100mg,rheumatology,610.00,,2024-02-02
+DRG-16,psoriaclear gel,DERMATOLOGY,280.00,5.5,01-09-2021
+DRG-17,leukostop 50mg,oncology,2200.00,16.0,2020-12-08
+DRG-18,lipoclean 20mg,cardiology,210.00,3.5,2022-03-19
+DRG-19,migranix 5mg,neurology,390.00,6.5,2023/10/11
+DRG-20,bronchovive 200mcg,pulmonology ,540.00,,2024-04-22
+DRG-21,  allergex   forte,immunology,175.00,4.5,2021-01-30
+DRG-22,thyrobalance 75mcg,endocrinology,130.00,2.0,2020-07-07
+DRG-23,osteoplus 500mg,rheumatology,320.00,5.0,2022-06-15
+DRG-24,eczemasoothe balm,dermatology,225.00,,12-12-2023
+DRG-25,tumorblock  150mg,oncology,2750.00,15.5,2024-06-01

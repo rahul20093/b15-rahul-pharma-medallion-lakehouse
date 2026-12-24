@@ -1,0 +1,26 @@
+hcp_id,npi_id,full_name,specialty,clinic_city,territory_code,tier,email,onboard_date,created_date,modified_date
+HCP-101,1987654301,Dr. Aravind Nair,ONCOLOGY,Chennai,SOUTH-T3,Platinum,aravind.nair@apollo.in,2024-01-15,2024-01-15 08:00:00,2026-12-09 09:30:00
+HCP-103,1987654303,Dr. Rohan Deshmukh,neurology,Mumbai,WEST-T1,Platinum,rohan.d@fortis.in,2022-11-20,2022-11-20 08:00:00,2026-12-09 10:15:00
+HCP-107,1987654307,Dr. Siddharth Rao,Oncology,Pune,WEST-T2,Platinum,s.rao@rubyhall.in,2022-04-18,2022-04-18 08:00:00,2026-12-09 11:00:00
+HCP-108,1987654308,Dr. Priyanka Menon,endocrinology,Kochi,SOUTH-T2,Silver,priyanka.m@aster.in,2024-07-01,2024-07-01 08:00:00,2026-12-09 11:30:00
+HCP-114,1987654314,Dr. Suresh Babu,cardiology,Bengaluru,SOUTH-T2,Platinum,suresh.babu@kmch.in,2021-10-03,2021-10-03 08:00:00,2026-12-09 12:00:00
+HCP-111,1987654311,  dr. deepika   sharma ,oncology,jaipur,NORTH-T2,Gold,DEEPIKA.SHARMA@SMS.IN,2026-12-09,2026-12-09 08:00:00,2026-12-09 08:00:00
+HCP-127,1987654327,Dr. Harsh Vardhan,cardiology,indore,WEST-T1,Gold,harsh.v@chl.in,2026-12-09,2026-12-09 08:15:00,2026-12-09 08:15:00
+HCP-128,1987654328,dr. tanvi  desai,oncology,vadodara,WEST-T2,Platinum,tanvi.desai@sterling.in,2026-12-09,2026-12-09 08:30:00,2026-12-09 08:30:00
+HCP-129,1987654329,Dr. Gautam Roy,immunology,guwahati,EAST-T1,Silver,gautam.roy@narayana.in,2026-12-09,2026-12-09 08:45:00,2026-12-09 08:45:00
+HCP-130,1987654330,DR. ANJALI   NAIR,neurology,mysuru,SOUTH-T2,Bronze,anjali.nair_invalid,2026-12-09,2026-12-09 09:00:00,2026-12-09 09:00:00
+HCP-131,1987654331,Dr. Pranav Tiwari,pulmonology,kanpur,NORTH-T1,Gold,pranav.t@regency.in,2026-12-09,2026-12-09 09:10:00,2026-12-09 09:10:00
+HCP-132,1987654332,dr. bhavna agarwal,endocrinology,patna,EAST-T1,Silver,bhavna.a@paras.in,2026-12-09,2026-12-09 09:20:00,2026-12-09 09:20:00
+HCP-133,1987654333,Dr. Sameer Khan,rheumatology,hyderabad,SOUTH-T2,Gold,sameer.khan@yashoda.in,2026-12-09,2026-12-09 09:40:00,2026-12-09 09:40:00
+HCP-134,1987654334,  dr. radhika rao ,dermatology,vijayawada,SOUTH-T2,Bronze,,2026-12-09,2026-12-09 09:50:00,2026-12-09 09:50:00
+HCP-135,1987654335,Dr. Abhinav Jain,oncology,delhi,NORTH-T1,Platinum,abhinav.jain@blk.in,2026-12-09,2026-12-09 10:00:00,2026-12-09 10:00:00
+HCP-136,1987654336,dr. kriti saxena,cardiology,agra,NORTH-T2,Silver,kriti.s@pushpanjali.in,2026-12-09,2026-12-09 10:10:00,2026-12-09 10:10:00
+HCP-137,1987654337,Dr. Mohan Kumar,pulmonology,salem,SOUTH-T1,Bronze,mohan.k@manipal.in,2026-12-09,2026-12-09 10:20:00,2026-12-09 10:20:00
+HCP-138,1987654338,dr. nisha verma,,ranchi,EAST-T1,Standard,nisha.verma@medica.in,2026-12-09,2026-12-09 10:30:00,2026-12-09 10:30:00
+HCP-139,1987654339,Dr. Kunal Mehta,immunology,mumbai,WEST-T1,Platinum,kunal.mehta@lilavati.in,2026-12-09,2026-12-09 10:40:00,2026-12-09 10:40:00
+HCP-140,1987654340,dr. swati  bose,neurology,bhubaneswar,EAST-T1,Gold,swati.bose@apollo.in,2026-12-09,2026-12-09 10:50:00,2026-12-09 10:50:00
+HCP-141,1987654341,Dr. Yashwant Reddy,rheumatology,guntur,SOUTH-T2,Silver,yashwant.r@ramesh.in,2026-12-09,2026-12-09 11:10:00,2026-12-09 11:10:00
+HCP-142,1987654342,dr. pallavi deshmukh,endocrinology,nashik,WEST-T2,Gold,pallavi.d@wockhardt.in,2026-12-09,2026-12-09 11:20:00,2026-12-09 11:20:00
+HCP-143,1987654343,Dr. Tarun Bajaj,dermatology,ludhiana,NORTH-T2,Bronze,tarun.bajaj@dmc.in,2026-12-09,2026-12-09 11:40:00,2026-12-09 11:40:00
+HCP-144,1987654344,dr. lakshmi narayanan,cardiology,trichy,SOUTH-T1,Gold,lakshmi.n@kauvery.in,2026-12-09,2026-12-09 11:50:00,2026-12-09 11:50:00
+HCP-144,1987654344,Dr. Lakshmi Narayanan,CARDIOLOGY,Trichy,SOUTH-T1,Platinum,lakshmi.narayanan@kauvery.in,2026-12-09,2026-12-09 11:50:00,2026-12-09 12:30:00

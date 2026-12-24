@@ -1,0 +1,29 @@
+hcp_id,npi_id,full_name,specialty,clinic_city,territory_code,tier,email,onboard_date,created_date,modified_date
+HCP-101,1987654301,  dr. aravind   nair  ,oncology ,chennai,SOUTH-T1,Platinum,ARAVIND.NAIR@APOLLO.IN,15-01-2024,2024-01-15 08:00:00,2026-12-01 09:00:00
+HCP-101,1987654301,dr. aravind nair,ONCOLOGY,Chennai,SOUTH-T1,Platinum,aravind.nair@apollo.in,2024-01-15,2024-01-15 08:00:00,2026-12-05 14:30:00
+HCP-102,1987654302,DR. MEENAKSHI   IYER,cardiology,bengaluru,SOUTH-T2,,meenakshi.iyer_invalid_email,2023-06-10,2023-06-10 08:00:00,2026-12-02 10:15:00
+HCP-103,1987654303,  dr. rohan deshmukh,,MUMBAI,WEST-T1,Gold,ROHAN.D@FORTIS.IN,2022/11/20,2022-11-20 08:00:00,2026-12-02 11:00:00
+HCP-104,1987654304,Dr. Kavya   Reddy,neurology,hyderabad ,,Silver,,2024-03-05,2024-03-05 08:00:00,2026-12-03 08:45:00
+HCP-105,1987654305,dr. vikramaditya singh,PULMONOLOGY,new delhi,NORTH-T1,Gold,vikram.singh@maxhealth.in,08-08-2021,2021-08-08 08:00:00,2026-12-03 12:00:00
+HCP-106,1987654306,  dr. ananya  sen ,immunology,kolkata,EAST-T1,,ananya.sen@amri,2023-09-12,2023-09-12 08:00:00,2026-12-04 09:20:00
+HCP-107,1987654307,Dr. Siddharth Rao,Oncology,pune,WEST-T2,Platinum,siddharth.rao@rubyhall.in,2022-04-18,2022-04-18 08:00:00,2026-12-04 15:10:00
+HCP-108,1987654308,dr. priyanka menon,endocrinology,kochi,SOUTH-T2,Bronze,priyanka.m@aster.in,2024-07-01,2024-07-01 08:00:00,2026-12-05 10:00:00
+HCP-109,1987654309,  DR. KARTHIK  SUBRAMANIAN,Cardiology,CHENNAI,SOUTH-T1,Gold,karthik.s@miot.in,2023-02-28,2023-02-28 08:00:00,2026-12-05 11:30:00
+HCP-109,1987654309,Dr. Karthik Subramanian,CARDIOLOGY,Chennai,SOUTH-T1,Platinum,karthik.subramanian@miot.in,2023-02-28,2023-02-28 08:00:00,2026-12-06 09:00:00
+HCP-110,1987654310,Dr. Neha Kulkarni,rheumatology,mumbai,WEST-T1,Silver,neha.kulkarni@hinduja.in,2024-11-11,2024-11-11 08:00:00,2026-12-06 10:00:00
+HCP-112,1987654312,  dr. rajesh   verma,oncology,ahmedabad,WEST-T2,Gold,rajesh.verma@zydus.in,2023-05-14,2023-05-14 08:00:00,2026-12-01 11:00:00
+HCP-113,1987654313,DR. SHALINI  GUPTA ,dermatology ,noida,NORTH-T1,Silver,shalini.gupta@,19/08/2022,2022-08-19 08:00:00,2026-12-02 09:30:00
+HCP-114,1987654314,Dr. Suresh Babu,cardiology,coimbatore,SOUTH-T1,Platinum,suresh.babu@kmch.in,2021-10-03,2021-10-03 08:00:00,2026-12-02 14:20:00
+HCP-115,1987654315,dr. aditi   joshi,,pune ,WEST-T2,Bronze,ADITI.JOSHI@JEHANGIR.IN,2024-01-22,2024-01-22 08:00:00,2026-12-03 10:10:00
+HCP-116,1987654316,Dr. Manish Malhotra,pulmonology,chandigarh,NORTH-T2,Gold,manish.m@pgimer.in,2022-12-01,2022-12-01 08:00:00,2026-12-03 16:00:00
+HCP-117,1987654317,  dr. divya  krishnan,endocrinology,madurai,,Silver,divya.k@meenakshi.in,04-04-2023,2023-04-04 08:00:00,2026-12-04 08:40:00
+HCP-118,1987654318,Dr. Nikhil Kapoor,neurology,lucknow,NORTH-T1,Gold,nikhil.kapoor@medanta.in,2023-11-18,2023-11-18 08:00:00,2026-12-04 12:15:00
+HCP-119,1987654319,dr. pooja bhatia,immunology,gurugram,NORTH-T1,,pooja.bhatia@artemis.in,2024-02-10,2024-02-10 08:00:00,2026-12-05 09:05:00
+HCP-120,1987654320,Dr. Vivek   Chatterjee,oncology,kolkata ,EAST-T1,Platinum,vivek.c@tmckolkata.in,2021-06-25,2021-06-25 08:00:00,2026-12-05 13:50:00
+HCP-120,1987654320,Dr. Vivek Chatterjee,ONCOLOGY,Kolkata,EAST-T1,Platinum,vivek.chatterjee@tmckolkata.in,2021-06-25,2021-06-25 08:00:00,2026-12-06 11:20:00
+HCP-121,1987654321,dr. sneha patel,rheumatology,surat,WEST-T2,Bronze,sneha.patel_gmail.com,2024-08-30,2024-08-30 08:00:00,2026-12-06 14:00:00
+HCP-122,1987654322,Dr. Arun Prakash,cardiology,visakhapatnam,SOUTH-T2,Gold,arun.prakash@care.in,2022/09/15,2022-09-15 08:00:00,2026-12-06 16:45:00
+HCP-123,1987654323,  dr. meera  iyer,dermatology,bengaluru,SOUTH-T2,Silver,meera.iyer@manipal.in,2023-07-19,2023-07-19 08:00:00,2026-12-07 09:00:00
+HCP-124,1987654324,Dr. Sanjay Kulkarni,pulmonology,nagpur,WEST-T1,Bronze,,2024-05-05,2024-05-05 08:00:00,2026-12-07 10:30:00
+HCP-125,1987654325,DR. RITU SHARMA,endocrinology,bhopal,NORTH-T2,Gold,ritu.sharma@bansal.in,2023-01-09,2023-01-09 08:00:00,2026-12-07 15:00:00
+HCP-126,1987654326,Dr. Varun   Menon,neurology,trivandrum,SOUTH-T2,Silver,varun.menon@kims.in,2024-09-20,2024-09-20 08:00:00,2026-12-08 08:30:00
