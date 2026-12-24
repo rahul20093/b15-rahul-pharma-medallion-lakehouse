@@ -74,7 +74,7 @@ These files require the Databricks runtime and are not standalone Python scripts
 
 ## Dashboard
 
-Published dashboard: [Insert published dashboard link]
+Published dashboard: https://dbc-f685da65-689c.cloud.databricks.com/dashboardsv3/01f1ff7e5a3a1474b64dfd5b4c2dcc41/published?o=7474660722103679
 
 ## Author
 
